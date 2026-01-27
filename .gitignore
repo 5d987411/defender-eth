@@ -1,0 +1,11 @@
+# Binary files
+target/
+# Dependencies
+Cargo.lock
+# Environment files
+.env
+# System files
+.DS_Store
+# IDE files
+.vscode/
+.idea/

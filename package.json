@@ -1,0 +1,61 @@
+{
+  "name": "defender-eth",
+  "displayName": "Defender Ethereum",
+  "description": "A 16-bit Defender-style arcade game with Ethereum blockchain integration",
+  "version": "1.0.0",
+  "publisher": {
+    "name": "Defender Ethereum Team",
+    "email": "contact@defender-eth.com"
+  },
+  "engines": {
+    "rust": "1.70+"
+  },
+  "categories": [
+    "Game",
+    "Arcade",
+    "Action"
+  ],
+  "keywords": [
+    "game",
+    "arcade",
+    "defender",
+    "ethereum",
+    "blockchain",
+    "nft",
+    "rust",
+    "16-bit",
+    "retro"
+  ],
+  "homepage": "https://github.com/yourusername/defender-eth",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/defender-eth.git"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "ggez": "0.9",
+    "rand": "0.8",
+    "anyhow": "1.0"
+  },
+  "devDependencies": {
+    "node": "16+",
+    "npm": "8+"
+  },
+  "scripts": {
+    "build": "cargo build --release",
+    "run": "cargo run",
+    "test": "cargo test",
+    "deploy": "npm run compile && npm run migrate",
+    "node": "npx hardhat node",
+    "compile": "npx hardhat compile",
+    "migrate": "npx hardhat run scripts/deploy.js"
+  },
+  "targetDependencies": {
+    "SDL2": {
+      "debian": "libsdl2-dev",
+      "ubuntu": "libsdl2-dev",
+      "fedora": "SDL2-devel",
+      "arch": "sdl2"
+    }
+  }
+}
